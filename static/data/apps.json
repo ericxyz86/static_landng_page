@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-23T23:45:00+08:00",
+  "updatedAt": "2026-12-15T21:20:00+08:00",
   "notes": "Canonical AI LABS app registry for apps.html and dashboard monitoring.",
   "categories": [
     {
@@ -276,12 +276,28 @@
           "name": "Issue Spread Tracker",
           "description": "Track how a client issue spreads across news, Facebook, Instagram, X and YouTube, with AI comment themes, a spread map and branded PDF reports.",
           "image": "static/images/app-previews/issue-spread-tracker.jpg",
-          "badgeNew": true,
+          "badgeNew": false,
           "appUrl": "https://issues.aiailabs.net",
           "links": [
             {
               "label": "Launch App",
               "url": "https://issues.aiailabs.net"
+            }
+          ],
+          "monitor": true,
+          "hibernated": false
+        },
+        {
+          "id": "denza-social-listening",
+          "name": "Denza Social Listening",
+          "description": "Social listening dashboard for Denza Philippines: share of voice against MPV and SUV rivals, sentiment, launch timeline and a printable brand health report.",
+          "image": "static/images/app-previews/denza-social-listening.jpg",
+          "badgeNew": true,
+          "appUrl": "https://denzapp.aiailabs.net",
+          "links": [
+            {
+              "label": "Launch App",
+              "url": "https://denzapp.aiailabs.net"
             }
           ],
           "monitor": true,
